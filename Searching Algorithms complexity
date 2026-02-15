@@ -1,0 +1,17 @@
+#	Algorithm Name	Time Complexity	Space Complexity	Best Used For
+1	Linear Search	O(n)	O(1)	Unsorted small arrays
+2	Binary Search (Iterative)	O(log n)	O(1)	Sorted arrays
+3	Binary Search (Recursive)	O(log n)	O(log n)	Sorted arrays
+4	Ternary Search	O(log₃ n)	O(log₃ n)	Sorted arrays
+5	Jump Search	O(√n)	O(1)	Sorted arrays
+6	Interpolation Search	O(log log n)	O(1)	Uniformly distributed data
+7	Exponential Search	O(log n)	O(1)	Unbounded arrays
+8	Fibonacci Search	O(log n)	O(1)	Sorted arrays
+9	Hashing	O(1) avg	O(n)	Direct key-value lookups
+10	BST Search	O(log n) avg	O(log n)	Dynamic data
+11	BFS	O(V+E)	O(V)	Graph level-order
+12	DFS	O(V+E)	O(V)	Graph depth-order
+13	Naive String	O(n*m)	O(1)	Small patterns
+14	KMP	O(n+m)	O(m)	Pattern matching
+15	Rabin-Karp	O(n+m) avg	O(1)	Multiple pattern search
+
